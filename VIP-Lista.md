@@ -3,8 +3,9 @@ Paavo Väyrynen
 Jussi Halla-aho
 Sebastian Tynkkynen
 Teuvo Hakkarainen
+Ilja Janitskin
 
-# Susanna koski - kokoomuksen suuri tulevaisuuden toivo - on koko grafin oikeistolaisin
+# Kokoomuksen suuri tulevaisuuden toivo - ja koko grafin oikeistolaisin
 Susanna Koski
 
 # Johtajisto
@@ -24,9 +25,16 @@ Anna-Maja Henriksson
 
 # Keskisuomalaisia
 Riitta Mäkinen
-Sinuhe Wallinheimo
 Bella Forsgrén
 Touko Aalto
 
 # Tietoteknikkoja kiinnostava
 Jyrki Kasvi
+Otso Kivekäs
+
+# Julkkiksia
+Pirkka-Pekka Petelius
+Katariina Souri
+Jani Valpio
+Janina Fry
+Sinuhe Wallinheimo
