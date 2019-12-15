@@ -22,6 +22,10 @@ Antti Lindtman
 Maria Ohisalo
 Katju Aro
 Anna-Maja Henriksson
+Kari Kulmala
+Simon Elo
+Sampo Terho
+Seppo Hauta-aho
 
 # Keskisuomalaisia
 Riitta Mäkinen
